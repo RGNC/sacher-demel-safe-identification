@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this verification code, please cite this repository."
+title: "Sacher–Demel: verification code for safe collective identification in membrane trees"
+type: software
+authors:
+  - family-names: "Riscos-Núñez"
+    given-names: "Agustín"
+    orcid: "https://orcid.org/0000-0002-5409-3578"
+  - family-names: "Andreu-Guzmán"
+    given-names: "José A."
+    orcid: "https://orcid.org/0000-0002-4109-7641"
+  - family-names: "Graciani"
+    given-names: "Carmen"
+    orcid: "https://orcid.org/0000-0002-3887-3494"
+  - family-names: "Martínez-del-Amor"
+    given-names: "Miguel Á."
+    orcid: "https://orcid.org/0000-0003-1065-8802"
+  - family-names: "Orellana-Martín"
+    given-names: "David"
+    orcid: "https://orcid.org/0000-0002-2892-6775"
+  - family-names: "Ramírez-de-Arellano"
+    given-names: "Antonio"
+    orcid: "https://orcid.org/0000-0002-4666-2494"
+  - family-names: "Romero-Jiménez"
+    given-names: "Álvaro"
+    orcid: "https://orcid.org/0000-0002-2638-9101"
+  - family-names: "Valencia-Cabrera"
+    given-names: "Luis"
+    orcid: "https://orcid.org/0000-0002-6576-9529"
+keywords:
+  - membrane computing
+  - P systems
+  - safe identification
+  - group testing
+  - reproducibility
+
+repository-code: "https://github.com/RGNC/sacher-demel-safe-identification"

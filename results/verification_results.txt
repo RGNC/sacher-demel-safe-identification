@@ -1,0 +1,10 @@
+1485 two-group instances: adaptive search == exact criterion
+All maximum-capacity values B<=4 verified (up to 7 hypotheses)
+3+3 signatures: ['001', '011', '000', '100', '110', '010'] branch supports: ['011', '110']
+Hidden leaf 0: 11 diagnosis steps, 7 service steps; 151 rules
+Hidden leaf 1: 11 diagnosis steps, 7 service steps; 151 rules
+Hidden leaf 2: 11 diagnosis steps, 7 service steps; 151 rules
+Hidden leaf 3: 11 diagnosis steps, 7 service steps; 151 rules
+Hidden leaf 4: 11 diagnosis steps, 7 service steps; 151 rules
+Hidden leaf 5: 11 diagnosis steps, 7 service steps; 151 rules
+All maximally-parallel test executions and 6 service outputs verified.
